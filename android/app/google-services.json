@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "565318562425",
+    "project_id": "chaoschesters",
+    "storage_bucket": "chaoschesters.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:565318562425:android:82e54b583d063118931aa8",
+        "android_client_info": {
+          "package_name": "com.chaosjest.jesterchaos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAViDOz_jk4CkPcDIgNnE1DVMHSEZk6CLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
